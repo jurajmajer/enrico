@@ -113,6 +113,14 @@
 		<name lang="en">All Saints' Day</name>
 	</holiday>
 	
+	<holiday validFrom="2026-01-01">
+		<date>
+			<fixedDate day="24" month="12" />
+		</date>
+		<name lang="hu">Szenteste</name>
+		<name lang="en">Christmas Eve</name>
+	</holiday>
+	
 	<holiday validFrom="2011-01-01">
 		<date>
 			<fixedDate day="25" month="12" />
